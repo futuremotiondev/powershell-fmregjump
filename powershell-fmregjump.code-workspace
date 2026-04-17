@@ -1,0 +1,35 @@
+{
+    // ${userHome}				         Path to the user's home folder
+    // ${workspaceFolder}		         Path to the folder opened in VS Code
+    // ${workspaceFolderBasename}        Name of the folder opened in VS Code without Slashes.
+    // ${file}					         Opened file
+    // ${fileWorkspaceFolder}	         Opened file's workspace folder
+    // ${relativeFile}			         Opened file relative to ${workspaceFolder}
+    // ${relativeFileDirname}	         Opened file's dirname relative to ${workspaceFolder}
+    // ${fileBasename}			         Opened file's basename
+    // ${fileBasenameNoExtension}        Opened file's basename with no file extension
+    // ${fileExtname}			         Opened file's extension
+    // ${fileDirname}			         Opened file's folder path
+    // ${fileDirnameBasename}	         Opened file's folder name
+    // ${cwd}					         The task runner's CWD upon startup of VSCode
+    // ${lineNumber}			         Current selected line number in the active file
+    // ${selectedText}			         Current selected text in the active file
+    // ${execPath}				         Path to the running VSCode executable
+    // ${defaultBuildTask}		         Name of the default build task
+    // ${pathSeparator}			         Path separator for the current OS
+    // ${/}						         Path separator for the current OS (Alias)
+    // ${workspaceFolder:FOLDER_NAME}    Namespace scoped path to FOLDER_NAME
+    "folders": [
+        {
+            "path": "."
+        }
+    ],
+    "settings": {
+        "terminal.integrated.cwd": "X:\\powershell-fmregjump",
+        "powershell.cwd": "X:\\powershell-fmregjump",
+        "editor.wordSeparators": "`~!@#$%^&*()=+[{]}\\|;:'\",.<>/?",
+        "powershell.startAutomatically": true,
+        "powershell.integratedConsole.showOnStartup": true,
+        "files.defaultLanguage": "powershell"
+    }
+}
